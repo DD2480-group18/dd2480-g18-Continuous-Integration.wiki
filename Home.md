@@ -19,7 +19,7 @@ POST /
 
 ### Code example
 ```
-
+curl -d '{"ref":"refs/heads/david-#11-extractFromPostReq-feat","after":"cc76bb2"}'-H "Content-Type: application/json" -X POST https://1bf464d1c73e.ngrok.io/
 ```
 
 ### Response
