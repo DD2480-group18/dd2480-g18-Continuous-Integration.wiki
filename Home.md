@@ -55,7 +55,98 @@ Status: 200 OK
 ```
 
 ```
-
+<html><head><title>Build 4</title></head><body><div style="text-align: center; width: 100%;"><h1>Commit fa07481 on branch TEST_total_success built at 20210210_165707 with id 4</h1></div><div><h2>Install results</h2><div style="width: 100%; border: 2px solid"><p>[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------------< group18:ci >-----------------------------
+[INFO] Building ci 1.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:2.8:resolve (default-cli) @ ci ---
+[INFO] 
+[INFO] The following files have been resolved:
+[INFO]    org.eclipse.jetty:jetty-io:jar:7.0.2.v20100331:compile
+[INFO]    org.eclipse.jetty:jetty-util:jar:7.0.2.v20100331:compile
+[INFO]    javax.servlet:javax.servlet-api:jar:4.0.1:provided
+[INFO]    org.junit.jupiter:junit-jupiter:jar:5.7.0:test
+[INFO]    org.junit.jupiter:junit-jupiter-engine:jar:5.7.0:test
+[INFO]    org.eclipse.jetty:jetty-http:jar:7.0.2.v20100331:compile
+[INFO]    org.eclipse.jetty:jetty-continuation:jar:7.0.2.v20100331:compile
+[INFO]    org.junit.jupiter:junit-jupiter-api:jar:5.7.0:compile
+[INFO]    javax.servlet:servlet-api:jar:2.5:compile
+[INFO]    org.eclipse.jetty:jetty-server:jar:7.0.2.v20100331:compile
+[INFO]    org.opentest4j:opentest4j:jar:1.2.0:compile
+[INFO]    org.junit.jupiter:junit-jupiter-params:jar:5.7.0:test
+[INFO]    org.junit.platform:junit-platform-commons:jar:1.7.0:compile
+[INFO]    org.apiguardian:apiguardian-api:jar:1.1.0:compile
+[INFO]    org.junit.platform:junit-platform-engine:jar:1.7.0:test
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.014 s
+[INFO] Finished at: 2021-02-10T16:56:37+01:00
+[INFO] ------------------------------------------------------------------------
+</p></div><h2>Build results</h2><div style="width: 100%; border: 2px solid"><p>[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------------< group18:ci >-----------------------------
+[INFO] Building ci 1.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:resources (default-resources) @ ci ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /Users/oscar/Desktop/dd2480-g18-Continuous-Integration/tmp_build/fa07481/dd2480-g18-Continuous-Integration/src/main/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.0:compile (default-compile) @ ci ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1 source file to /Users/oscar/Desktop/dd2480-g18-Continuous-Integration/tmp_build/fa07481/dd2480-g18-Continuous-Integration/target/classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.028 s
+[INFO] Finished at: 2021-02-10T16:56:45+01:00
+[INFO] ------------------------------------------------------------------------
+</p></div><h2>Test results</h2><div style="width: 100%; border: 2px solid"><p>[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------------< group18:ci >-----------------------------
+[INFO] Building ci 1.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:resources (default-resources) @ ci ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /Users/oscar/Desktop/dd2480-g18-Continuous-Integration/tmp_build/fa07481/dd2480-g18-Continuous-Integration/src/main/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.0:compile (default-compile) @ ci ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- maven-resources-plugin:3.0.2:testResources (default-testResources) @ ci ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /Users/oscar/Desktop/dd2480-g18-Continuous-Integration/tmp_build/fa07481/dd2480-g18-Continuous-Integration/src/test/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.0:testCompile (default-testCompile) @ ci ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 2 source files to /Users/oscar/Desktop/dd2480-g18-Continuous-Integration/tmp_build/fa07481/dd2480-g18-Continuous-Integration/target/test-classes
+[INFO] 
+[INFO] --- maven-surefire-plugin:2.22.1:test (default-test) @ ci ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running test.ExampleTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.188 s - in test.ExampleTest
+[INFO] Running SuccessTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s - in SuccessTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.427 s
+[INFO] Finished at: 2021-02-10T16:56:56+01:00
+[INFO] ------------------------------------------------------------------------
+</p></div></div></body></html>
 ```
 
 ***
